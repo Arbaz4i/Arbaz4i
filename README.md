@@ -1,5 +1,5 @@
 <img width="1280" height="1280" alt="photo_2026-12-07_23-44-45" src="https://github.com/user-attachments/assets/84539dd0-3a60-4eac-a312-59be3d230070" />
-## Hi there 👋
+## Hi Darling 👋
 
 <!--
 **Arbaz4i/Arbaz4i** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
