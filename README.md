@@ -37,4 +37,4 @@
 
 <a href="https://github.com/arbaz4i">GitHub</a>
 
-<p align="center"><sub>Arbaz4i · Creative portfolio generated with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=arbaz4i"></a></sub></p>
+<p align="center"><sub>Arbaz4i<a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=arbaz4i"></a></sub></p>
