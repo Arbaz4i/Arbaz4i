@@ -1,4 +1,4 @@
-<img width="960" height="540" alt="arbaz4i-readme" src="https://github.com/user-attachments/assets/a4b6c0fe-8d41-43a9-a4a3-e62bb763b409" />
+
 ### Hi Darling!!
 ## Selected work
 
